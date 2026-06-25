@@ -1,0 +1,9 @@
+venv/
+data/chroma/
+data/uploads/
+college_rules.db
+.env
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
